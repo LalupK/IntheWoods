@@ -9,6 +9,103 @@
 - Undeath - Voiced Temple of Arkay
 
 **Updated:**
+- HDT-SMP Creation Backpacks - Elsopa Potion Patch
+- NPCs React To Fire
+- FLICK - Fuzz's Legally Intelligible Core Kit
+- Flat World Map Framework Lite
+- SkyPrompt
+- Honed Metal
+- Widescreen Scale Removed
+- Texture Downscaler
+- More Informative Console
+- Shame of Skyrim
+- Lord's Mail - PBR
+- Bow of Shadows - PBR
+- Requiem - Vibrant Weapon Infusions
+- Requiem - Magic Redone - Visual Tweaks
+- Better Optimized Skyrim Meshes - Riften
+- Powerofthree's Tweaks
+- Equipment Durability System NG
+- Heavy Armory - New Weapons
+- Persistent Favorites
+- Natural Waterfalls
+- DynDOLOD - Resources 3
+- Reticle Arcs
+- The Heart of Dibella - Quest Expansion
+- Missives - Blacklist Expanded
+- BodySlide and Outfit Studio
+- Follower Dialogue Expansion - Jenassa
+- Left Hand Equipment Overhaul
+- More Thalmor Dossiers
+- CBBE 3BA Vanilla Outfits Redone - True Fluff
+- Immersive Dialogue Expansion - Dawnguard and Vigilants
+- Core Impact Framework
+- moreHUD - Inventory Edition
+- moreHUD
+- Light Placer
+- ConsolePlusPlus
+- Copy Paste In Menus
+- Luma Utility
+- Mini's Micro-Systems Framework
+- Helios
+- Neutral Whiterun Guards
+- Falmer 'Dialogue' Overhaul - Echolocation
+- Missives - Worldspace Additions
+- Merethic Grasslands - Vanilla Landscapes - PBR
+- Love Is In The Air - Dynamic NPC Marriages
+- Missile's IED Preset - Immersive Equipment Displays
+- Terrain Variation
+- HDR
+- Hair Specular
+- Mum's the Word NG
+- Player Name Randomizer
+- Horizon Fix
+- Destroy The Thieves Guild - A Thieves Guild Plus Plus Offshoot
+- CC Tundra Homestead - Tweaks and Enhancements
+- CC Hendraheim - Tweaks and Enhancements
+- RaceMenu
+- Unofficial Skyrim Special Edition Patch
+- Wetness Effects
+- CS Light
+- Shadow Scene Node Crash Fix
+- Fish Anywhere With Water
+- SkyUI
+- Baked Goods - Skyrim Engine Fixes
+- AnimObject Swapper
+- Base Object Swapper
+- SKSE Menu Framework
+- Whiterun Basement Tiling Fix
+- Carriage and Ferry Travel Overhaul - Useless Dock Removal - BOS
+- Stuff of Shadows - 3D Nightingale Stone and Stuff
+- Skeuomorphism of Skyrim - Immersive Plaque Reading Interface
+- Windhelm Entrance Offset Fix - BOS
+- Simplicity of Settlements - Dragon Bridge - BOS
+- Sharpen Other Swords II - AnimObject Swapper
+- Actually Useful Butter Churns - BOS
+- Dynamic Things Alternative - BOS
+- Stones of Solitude - Better Blended Rock Piles
+- Cathedral - 3D Mountain Flowers - BOS
+- Mehrunes Dagon Unique Shrine
+- Keyword Item Distributor
+- Screen Space Global Illumination
+- Folded Rag Diversification
+- Alduin's Bane - Scene Workaround
+- Crafting Recipe Distributor
+- Kilkreath Ruins Candle Light Performance Fix - BOS
+- Tomato's PBR Vanilla Trees
+- CBPC - Physics with Collisions
+- Crash Logger SSE AE VR - PDB Support
+- Follower Dialogue Expansion - Faralda
+- Here We Go Again - World Interactions
+- Swiftly Order Squad - Simply Order Summons
+- Community Shaders
+- Skylighting
+- Evil Dead Trees - BOS
+- Belethor's Sister - Quest
+- Gesture Animation Remix
+- Assorted Mesh Fixes
+- No Grass In Objects
+- NPC Animation Remix
 
 </Details>
 
