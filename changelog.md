@@ -1,3 +1,16 @@
+# **1.4.0**
+<Details>
+
+**Added:**
+
+**Changes & Fixes:**
+
+**Removed:**
+
+**Updated:**
+
+</Details>
+
 # **1.3.0**
 <Details>
 
