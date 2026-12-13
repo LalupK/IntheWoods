@@ -3,12 +3,10 @@
 
 **Added:**
 
-**Changes & Fixes:**
-
 **Removed:**
-- Undeath - Voiced Temple of Arkay
-- Spare Drahff and Hewnon - Ratway Scene Tweaked
 - Carriage Service for Goldenhills Plantation
+- Spare Drahff and Hewnon - Ratway Scene Tweaked
+- Undeath - Voiced Temple of Arkay
 
 **Updated:**
 
