@@ -6,6 +6,7 @@
 **Changes & Fixes:**
 
 **Removed:**
+- Undeath - Voiced Temple of Arkay
 
 **Updated:**
 
