@@ -16,6 +16,7 @@
 - Spare Drahff and Hewnon - Ratway Scene Tweaked
 - Undeath - Voiced Temple of Arkay
 - Riften Ragged Flagon Flickering Fix
+- Solitude Clock Tower - PBR
 
 **Updated:**
 - HDT-SMP Creation Backpacks - Elsopa Potion Patch
