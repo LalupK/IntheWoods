@@ -2,6 +2,9 @@
 <Details>
 
 **Added:**
+- Book Covers Skyrim PBR - Albedo Fix
+- Smooth Lip Sync NG
+- 
 
 **Removed:**
 - Carriage Service for Goldenhills Plantation
