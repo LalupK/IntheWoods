@@ -5,11 +5,12 @@
 - Book Covers Skyrim PBR - Albedo Fix
 - Smooth Lip Sync NG
 - Solitude Clock Tower - Glow Addon - PBR
-- Lux - Myrwatch Updated Patch
 - Crash Fix Compendium
 - Rudy HQ - Standing Stones
 - Rudy HQ - Standing Stones - PBR
 - Runtime File Resolver
+- Grass Optimizations
+- Procedural Aurora
 
 **Removed:**
 - Carriage Service for Goldenhills Plantation
