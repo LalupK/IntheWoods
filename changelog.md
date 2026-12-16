@@ -107,6 +107,17 @@
 - Assorted Mesh Fixes
 - No Grass In Objects
 - NPC Animation Remix
+- Kryptopyr's Patch Hub
+- Thieves Guild Alternative Endings
+- Smooth Terrain
+- Ebony Armors and Weapons Retexture - Half
+- Apocryphal Library
+- Apocryphal Library - Undeath Remastered Integration
+- XP32 Maximum Skeleton Special Extended
+- Follower Dialogue Expansion - Rayya
+- Better Optimized Skyrim Meshes - Solitude
+- Navigator - Navmesh Fixes
+- Lightened Skyrim - BOS
 
 </Details>
 
