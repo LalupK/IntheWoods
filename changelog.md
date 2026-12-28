@@ -20,6 +20,7 @@
 - Riften Ragged Flagon Flickering Fix
 - Solitude Clock Tower - PBR
 - Horizon Fix
+- Hovels of Hagravens - PBR
 
 **Updated:**
 - HDT-SMP Creation Backpacks - Elsopa Potion Patch
