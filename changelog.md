@@ -21,6 +21,8 @@
 - Solitude Clock Tower - PBR
 - Horizon Fix
 - Hovels of Hagravens - PBR
+- Malignis Animations - Bathing in Skyrim - Renewed
+- Malignis Animations - BiSR - Dirt and Blood Patch
 
 **Updated:**
 - HDT-SMP Creation Backpacks - Elsopa Potion Patch
