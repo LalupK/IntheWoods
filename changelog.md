@@ -10,6 +10,9 @@
 - Grass Optimizations
 - Procedural Aurora
 
+**Changes:**
+- Load order changes for Neutral Civil War Forts and The Stumbling Sabrecat 
+
 **Removed:**
 - Carriage Service for Goldenhills Plantation
 - Spare Drahff and Hewnon - Ratway Scene Tweaked
