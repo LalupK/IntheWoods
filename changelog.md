@@ -16,6 +16,7 @@
 - Undeath - Voiced Temple of Arkay
 - Riften Ragged Flagon Flickering Fix
 - Solitude Clock Tower - PBR
+- Horizon Fix
 
 **Updated:**
 - HDT-SMP Creation Backpacks - Elsopa Potion Patch
