@@ -129,6 +129,36 @@
 - First Person Paused Menus Light Detachment Fix
 - Follower Dialogue Expansion - Valerica
 - Embers XD
+- Worldspace Transition Tweaks
+- Upscaling
+- SkyPatcher
+- Terrain Blending
+- Saving on Steed - Horse Save Load Fix
+- Dynamic String Distributor
+- Sweeping Organizes Stuff - Use Broom to Clean Mess
+- Fully Harvest Hanging Carcasses and Coin Purses
+- Remove Whiterun Rapid Rocks - BOS
+- LeveledList Crash Fix
+- Erandur Dialogue Edits
+- Hunters Dialogue Edit
+- Book Covers Skyrim - Vanilla-Like Tweaks and Fixes
+- Hearthfire - Craftable Wintersun Shrines
+- Sky Haven Temple Addon - BOS Color Variance
+- Player Name Randomizer - Show in UI
+- Grab And Throw - Show in UI
+- Alchemical Appraisal Services
+- Follower Dialogue Expansion - Brelyna Maryon
+- Follower Dialogue Expansion - Aela the Huntress
+- Follower Dialogue Expansion - Lisette
+- Follower Dialogue Expansion - Camilla Valerius
+- Follower Dialogue Expansion - Marcurio
+- Easy Console Commands
+- SkyPatcher - NARC Remade - No Animals Report Crimes
+- Draw Fix - Move Equip Animation Fix
+- Followers Sit on Carriages
+- Simplicity of Sea
+- ERM - Enhanced Rocks and Mountains - Fix and Addon
+- Tome Trials - Bardic College Book Exams
 
 </Details>
 
