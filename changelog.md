@@ -126,6 +126,9 @@
 - Better Optimized Skyrim Meshes - Solitude
 - Navigator - Navmesh Fixes
 - Lightened Skyrim - BOS
+- First Person Paused Menus Light Detachment Fix
+- Follower Dialogue Expansion - Valerica
+- Embers XD
 
 </Details>
 
