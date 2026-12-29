@@ -12,6 +12,7 @@
 - Icy Winterhold's Spire
 - Sothasimp PBR Hub
 - Follower Dialogue Expansion - Karliah
+- NORDIC UI Remade
 
 **Changes:**
 - Load order changes for Neutral Civil War Forts and The Stumbling Sabrecat 
@@ -27,6 +28,7 @@
 - Malignis Animations - Bathing in Skyrim - Renewed
 - Malignis Animations - BiSR - Dirt and Blood Patch
 - Riften Temple Sconce Fix
+- NORDIC UI - Interface Overhaul
 
 **Updated:**
 - HDT-SMP Creation Backpacks - Elsopa Potion Patch
