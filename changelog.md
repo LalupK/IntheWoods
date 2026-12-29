@@ -166,6 +166,9 @@
 - Simplicity of Sea
 - ERM - Enhanced Rocks and Mountains - Fix and Addon
 - Tome Trials - Bardic College Book Exams
+- Narrative Gameplay Consistent Dialogue Tweaks
+- Skyrim Unbound Reborn (Alternate Start)
+- Invisible Rune Explosion Fix
 
 </Details>
 
