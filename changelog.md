@@ -11,6 +11,7 @@
 - Procedural Aurora
 - Icy Winterhold's Spire
 - Sothasimp PBR Hub
+- Follower Dialogue Expansion - Karliah
 
 **Changes:**
 - Load order changes for Neutral Civil War Forts and The Stumbling Sabrecat 
