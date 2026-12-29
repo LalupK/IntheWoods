@@ -25,6 +25,7 @@
 - Hovels of Hagravens - PBR
 - Malignis Animations - Bathing in Skyrim - Renewed
 - Malignis Animations - BiSR - Dirt and Blood Patch
+- Riften Temple Sconce Fix
 
 **Updated:**
 - HDT-SMP Creation Backpacks - Elsopa Potion Patch
