@@ -9,6 +9,7 @@
 - Runtime File Resolver
 - Grass Optimizations
 - Procedural Aurora
+- Icy Winterhold's Spire
 
 **Changes:**
 - Load order changes for Neutral Civil War Forts and The Stumbling Sabrecat 
