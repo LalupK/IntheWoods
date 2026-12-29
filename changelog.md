@@ -10,6 +10,7 @@
 - Grass Optimizations
 - Procedural Aurora
 - Icy Winterhold's Spire
+- Sothasimp PBR Hub
 
 **Changes:**
 - Load order changes for Neutral Civil War Forts and The Stumbling Sabrecat 
