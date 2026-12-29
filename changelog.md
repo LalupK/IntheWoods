@@ -13,6 +13,7 @@
 - Sothasimp PBR Hub
 - Follower Dialogue Expansion - Karliah
 - NORDIC UI Remade
+- Sound Pool Limit Fix
 
 **Changes:**
 - Load order changes for Neutral Civil War Forts and The Stumbling Sabrecat 
