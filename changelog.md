@@ -196,6 +196,8 @@
 - Conjuration Limit Fix
 - Automatic CRDW
 - Skyrim Runtime Swapper
+- PGPatcher
+- DynDOLOD
 
 </Details>
 
