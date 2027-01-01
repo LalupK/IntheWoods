@@ -39,6 +39,7 @@
 - NORDIC UI - Interface Overhaul
 - See Planted Items Fix
 - Ulfric and Elisif Wear the Jagged Crown - Stand USSEP
+- Happy Little Trees - Better Dynamic Ash Patch
 
 **Updated:**
 - HDT-SMP Creation Backpacks - Elsopa Potion Patch
