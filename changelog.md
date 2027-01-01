@@ -188,6 +188,12 @@
 - Invisible Rune Explosion Fix
 - Better Dynamic Snow
 - Better Dynamic Ash
+- Follower Dialogue Expansion - Mjoll the Lioness
+- Sink of Scrubbing - Interactive Wash Basins
+- Happy Little Trees - PBR
+- Perk Entry Point Extender
+- Slow Time Unbound
+- Conjuration Limit Fix
 
 </Details>
 
