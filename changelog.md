@@ -42,6 +42,7 @@
 - See Planted Items Fix
 - Ulfric and Elisif Wear the Jagged Crown - Stand USSEP
 - Happy Little Trees - Better Dynamic Ash Patch
+- Fur Shaders for Xavbio Retextures Redux
 
 **Updated:**
 - HDT-SMP Creation Backpacks - Elsopa Potion Patch
@@ -201,6 +202,7 @@
 - PGPatcher
 - DynDOLOD
 - Fires and Embers Clipping Fix
+- Absorb Spell XP Fix
 
 </Details>
 
