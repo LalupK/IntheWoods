@@ -200,6 +200,7 @@
 - Skyrim Runtime Swapper
 - PGPatcher
 - DynDOLOD
+- Fires and Embers Clipping Fix
 
 </Details>
 
