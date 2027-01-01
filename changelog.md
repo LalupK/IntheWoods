@@ -195,6 +195,7 @@
 - Slow Time Unbound
 - Conjuration Limit Fix
 - Automatic CRDW
+- Skyrim Runtime Swapper
 
 </Details>
 
