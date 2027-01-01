@@ -20,6 +20,7 @@
 - Simple Farming Overhaul
 - Civil War Questline Fixed AF
 - Missives - Real UI
+- XPMF - Extended Projected Materials Framework
 
 **Changes:**
 - Load order changes for Neutral Civil War Forts and The Stumbling Sabrecat 
@@ -184,6 +185,8 @@
 - Narrative Gameplay Consistent Dialogue Tweaks
 - Skyrim Unbound Reborn (Alternate Start)
 - Invisible Rune Explosion Fix
+- Better Dynamic Snow
+- Better Dynamic Ash
 
 </Details>
 
