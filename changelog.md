@@ -23,8 +23,9 @@
 - XPMF - Extended Projected Materials Framework
 - Temple of the Divines - Stained Glass - PBR
 
-**Changes:**
+**Changes & Fixes:**
 - Load order changes for Neutral Civil War Forts and The Stumbling Sabrecat
+- Fixed Carriage at Goldenhills Plantation (whoops)
 - Author note: look into SunHelm, Vampire Ashes, and 
 
 **Removed:**
