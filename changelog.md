@@ -23,7 +23,8 @@
 - XPMF - Extended Projected Materials Framework
 
 **Changes:**
-- Load order changes for Neutral Civil War Forts and The Stumbling Sabrecat 
+- Load order changes for Neutral Civil War Forts and The Stumbling Sabrecat
+- Author note: look into SunHelm, Vampire Ashes, and 
 
 **Removed:**
 - Carriage Service for Goldenhills Plantation
