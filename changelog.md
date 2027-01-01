@@ -21,6 +21,7 @@
 - Civil War Questline Fixed AF
 - Missives - Real UI
 - XPMF - Extended Projected Materials Framework
+- Temple of the Divines - Stained Glass - PBR
 
 **Changes:**
 - Load order changes for Neutral Civil War Forts and The Stumbling Sabrecat
