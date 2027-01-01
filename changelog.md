@@ -34,6 +34,7 @@
 - Malignis Animations - BiSR - Dirt and Blood Patch
 - Riften Temple Sconce Fix
 - NORDIC UI - Interface Overhaul
+- See Planted Items Fix
 
 **Updated:**
 - HDT-SMP Creation Backpacks - Elsopa Potion Patch
