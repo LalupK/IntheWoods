@@ -14,6 +14,8 @@
 - Follower Dialogue Expansion - Karliah
 - NORDIC UI Remade
 - Sound Pool Limit Fix
+- No Follower Pushing Player After Load Doors
+- Silencing of Sizzling - No Magic Sounds After Load
 
 **Changes:**
 - Load order changes for Neutral Civil War Forts and The Stumbling Sabrecat 
