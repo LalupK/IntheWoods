@@ -18,6 +18,7 @@
 - Silencing of Sizzling - No Magic Sounds After Load
 - Real Water for Aquarium Fish Tanks
 - Simple Farming Overhaul
+- Civil War Questline Fixed AF
 
 **Changes:**
 - Load order changes for Neutral Civil War Forts and The Stumbling Sabrecat 
