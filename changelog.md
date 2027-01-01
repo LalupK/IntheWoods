@@ -26,6 +26,7 @@
 **Changes & Fixes:**
 - Load order changes for Neutral Civil War Forts and The Stumbling Sabrecat
 - Fixed Carriage at Goldenhills Plantation (whoops)
+- Removed pelts from IED preset
 - Author note: look into SunHelm, Vampire Ashes, and 
 
 **Removed:**
