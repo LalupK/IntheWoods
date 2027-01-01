@@ -36,6 +36,7 @@
 - Riften Temple Sconce Fix
 - NORDIC UI - Interface Overhaul
 - See Planted Items Fix
+- Ulfric and Elisif Wear the Jagged Crown - Stand USSEP
 
 **Updated:**
 - HDT-SMP Creation Backpacks - Elsopa Potion Patch
