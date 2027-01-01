@@ -194,6 +194,7 @@
 - Perk Entry Point Extender
 - Slow Time Unbound
 - Conjuration Limit Fix
+- Automatic CRDW
 
 </Details>
 
