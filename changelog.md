@@ -205,6 +205,7 @@
 - DynDOLOD
 - Fires and Embers Clipping Fix
 - Absorb Spell XP Fix
+- Lore-Friendly Load Screen Compendium (Loading Screens)
 
 </Details>
 
